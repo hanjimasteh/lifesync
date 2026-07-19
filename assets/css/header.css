@@ -1,0 +1,227 @@
+/* ==========================================
+   HEADER
+========================================== */
+
+.header{
+
+    height:85px;
+
+    background:var(--card);
+
+    border-bottom:1px solid var(--border);
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 30px;
+
+}
+
+/* ==========================================
+   LEFT
+========================================== */
+
+.header-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.page-title{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:5px;
+
+}
+
+.page-title h2{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    color:var(--white);
+
+}
+
+.page-title span{
+
+    color:var(--text-light);
+
+    font-size:14px;
+
+}
+
+.page-title small{
+
+    color:#777;
+
+    font-size:13px;
+
+}
+
+/* ==========================================
+   RIGHT
+========================================== */
+
+.header-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+/* ==========================================
+   ICON BUTTON
+========================================== */
+
+.icon-btn{
+
+    width:46px;
+
+    height:46px;
+
+    border-radius:14px;
+
+    background:var(--secondary);
+
+    color:var(--white);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+.icon-btn:hover{
+
+    background:var(--primary);
+
+    transform:translateY(-2px);
+
+}
+
+/* ==========================================
+   PROFILE
+========================================== */
+
+.profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    padding:8px 14px;
+
+    border-radius:15px;
+
+    transition:.3s;
+
+}
+
+.profile:hover{
+
+    background:#222;
+
+}
+
+.profile-image{
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:50%;
+
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        #a52a4d
+    );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#fff;
+
+    font-size:18px;
+
+    font-weight:700;
+
+}
+
+.profile-info{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.profile-info h4{
+
+    color:var(--white);
+
+    font-size:15px;
+
+    font-weight:600;
+
+}
+
+.profile-info span{
+
+    color:var(--text-light);
+
+    font-size:13px;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+    .header{
+
+        padding:0 15px;
+
+    }
+
+    .page-title h2{
+
+        font-size:22px;
+
+    }
+
+    .profile-info{
+
+        display:none;
+
+    }
+
+}

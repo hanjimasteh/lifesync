@@ -1,0 +1,207 @@
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+.sidebar{
+
+    width:280px;
+
+    min-height:100vh;
+
+    background:var(--card);
+
+    border-right:1px solid var(--border);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    padding:30px 20px;
+
+    transition:.3s;
+
+}
+
+/* ==========================================
+   LOGO
+========================================== */
+
+.logo{
+
+    margin-bottom:40px;
+
+    text-align:center;
+
+}
+
+.logo h2{
+
+    font-size:32px;
+
+    font-weight:800;
+
+    color:var(--primary);
+
+    letter-spacing:1px;
+
+}
+
+.logo span{
+
+    display:block;
+
+    margin-top:8px;
+
+    color:var(--text-light);
+
+    font-size:13px;
+
+}
+
+/* ==========================================
+   MENU
+========================================== */
+
+.sidebar nav{
+
+    flex:1;
+
+}
+
+.sidebar ul{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+.sidebar li{
+
+    border-radius:14px;
+
+    overflow:hidden;
+
+}
+
+.sidebar li a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:15px 18px;
+
+    color:var(--text);
+
+    font-size:15px;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.sidebar li a i{
+
+    width:22px;
+
+    text-align:center;
+
+    font-size:18px;
+
+}
+
+/* Hover */
+
+.sidebar li:hover{
+
+    background:#242424;
+
+}
+
+/* Active */
+
+.sidebar li.active{
+
+    background:var(--primary);
+
+    box-shadow:0 8px 20px rgba(122,31,61,.35);
+
+}
+
+.sidebar li.active a{
+
+    color:#fff;
+
+}
+
+/* ==========================================
+   LOGOUT
+========================================== */
+
+.sidebar li:last-child{
+
+    margin-top:20px;
+
+}
+
+.sidebar li:last-child:hover{
+
+    background:rgba(239,68,68,.15);
+
+}
+
+.sidebar li:last-child a{
+
+    color:#ffb4b4;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:992px){
+
+    .sidebar{
+
+        width:90px;
+
+        padding:25px 12px;
+
+    }
+
+    .logo span{
+
+        display:none;
+
+    }
+
+    .logo h2{
+
+        font-size:22px;
+
+    }
+
+    .sidebar li a{
+
+        justify-content:center;
+
+        padding:16px;
+
+    }
+
+    .sidebar li a span{
+
+        display:none;
+
+    }
+
+}
